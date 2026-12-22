@@ -1,0 +1,12 @@
+ext {
+    extName = 'MangaTempest'
+    pkgNameSuffix = 'tr.mangatempest'
+    extClass = '.MangaTempest'
+    extVersionCode = 1
+    // Yetişkin içerik barındırıyorsa true yapın.
+    isNsfw = false
+    // Kullandığınız extensions-source deposunun common.gradle dosyası gerektiriyorsa sürümü açın:
+    // libVersion = '1.4'
+}
+
+apply from: "$rootDir/common.gradle"
